@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio de Forrageiras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brandmark">
+    <span class="mark">Franciosi Sementes</span>
+    <span class="divider">/</span>
+    <h1>Portfólio de Forrageiras</h1>
+  </div>
+  <div class="toolbar">
+    <span class="counter" id="counter"><strong>01</strong>&nbsp;/&nbsp;18</span>
+    <button class="icon-btn" id="fullscreenBtn" type="button" aria-label="Tela cheia">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="stage-wrap">
+  <div class="stage mode-single" id="stage">
+    <div class="book-shell">
+      <div class="page-frame">
+        <img id="baseImg" src="./imagens/pagina-01.jpg" alt="Capa do Portfólio de Forrageiras" />
+      </div>
+    </div>
+    <div class="spine" aria-hidden="true"></div>
+    <div id="leafHolder"></div>
+
+    <button class="nav-zone prev" id="prevZone" aria-label="Página anterior"></button>
+    <button class="nav-zone next" id="nextZone" aria-label="Próxima página"></button>
+
+    <button class="nav-arrow prev" id="prevArrow" type="button" aria-label="Página anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="nav-arrow next" id="nextArrow" type="button" aria-label="Próxima página">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+</main>
+
+<div class="filmstrip-wrap">
+  <div class="filmstrip" id="filmstrip" role="tablist" aria-label="Páginas do portfólio"></div>
+</div>
+
+<p class="footnote">Use as setas do teclado, arraste ou toque nas miniaturas para navegar &middot; <strong>18 páginas</strong></p>
+  <script src="portfolio.js"></script>
+</body>
+</html>
